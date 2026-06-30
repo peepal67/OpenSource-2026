@@ -47,7 +47,7 @@ const CodeOfConduct = () => {
                 <p>We are committed to creating a safe and supportive environment. If you experience or observe any behavior that violates our community standards, we encourage you to come forward and report the incident promptly.</p>
                 <p>
                 <b>Reporting Channels</b>: You have multiple confidential ways to report concerns:
-                - Email: Reach out directly to <a>pdsc.nepal@gmail.com</a>
+                - Email: Reach out directly to <a href="mailto:pdsc.nepal@gmail.com">pdsc.nepal@gmail.com</a>
                 - Direct Contact: Connect with any PDSC committee member personally
                 </p>
                 <p><b>Confidentiality Guarantee</b>: We prioritize your privacy. All reports are treated with the utmost confidentiality. We will not disclose any details of your report to the broader community without obtaining your explicit consent. Your safety and comfort are our primary concerns.</p>
