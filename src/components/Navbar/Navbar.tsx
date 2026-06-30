@@ -32,7 +32,7 @@ const moveToPage = (page:string) => {
   window.scrollTo(0,0);
 }
   return (
-    <header className="main-header clearfix" role="header">
+    <header className="main-header clearfix" role="banner">
       <div className="logo" onClick={()=>scrollToSection('section1')}>
         <img src={logo} alt="" width="110" height="35" />
       </div>
@@ -49,7 +49,7 @@ const moveToPage = (page:string) => {
               <li><a style={{color:'white',cursor:'pointer'}} onClick={()=>moveToPage('code-of-conduct')}>Code of conduct</a></li>
             </ul>
           </li>
-          <li><a style={{color:'white',cursor:'pointer'}} onClick={()=>scrollToSection('section4-events')}>Events</a></li>
+          <li><a style={{color:'white',cursor:'pointer'}} onClick={()=>scrollToSection('section4')}>Events</a></li>
           <li><a style={{color:'white',cursor:'pointer'}} onClick={()=>scrollToSection('section46')}>Our Partners</a></li>
           <li><a style={{color:'white',cursor:'pointer'}} onClick={()=>scrollToSection('section6')}>Contact</a></li>
         </ul>

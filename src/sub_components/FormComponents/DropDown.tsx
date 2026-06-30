@@ -5,7 +5,7 @@ export default function DropdownInput({ id, placeholder }:{id: string, placehold
   return (
         <fieldset>
             <select
-            id="year"
+            id={id}
             style={ {
                 width: '100%',
                 height: '40px',
